@@ -1,4 +1,4 @@
-# RainyDayExpenses 0.1.4
+# RainyDayExpenses 0.1.5
 
 Bills, fees for records and lab work, dearer tools, and tips you can buy.
 
@@ -9,4 +9,4 @@ If you can't pay, the rest is overdue with a 10% late fee and is collected each 
 
 Staff at bars, diners and eateries sell tips about the murder you are working on: 80 crows for the first, twice as much for each later one, one a day per place, five per murder. Some staff know nothing and charge nothing.
 
-F8 shows your account. In the story, nothing is charged until the first case is over; shop prices change from the start. Every amount and part has a setting in `BepInEx/config`.
+F8 shows your account. On a controller, hold both shoulder buttons and pick Bills (new in 0.1.5, not tried in the game yet; needs Rainy Day Clear View 0.1.5 for the menu). In the story, nothing is charged until the first case is over; shop prices change from the start. Every amount and part has a setting in `BepInEx/config`.

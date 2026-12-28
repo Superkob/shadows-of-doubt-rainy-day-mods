@@ -1,4 +1,4 @@
-# RainyDayGangs 0.1.9
+# RainyDayGangs 0.1.10
 
 Two to four gangs in every city, with turf, bosses, wars and work for you.
 
@@ -13,7 +13,7 @@ Ask people "Who runs this block?" Shop workers, the usual table and v-mails betw
 
 Gangs go to war over blocks. Some murders are now gang murders (type SettledScore): the killer is from one gang, every victim from the other, and the name is left on the wall.
 
-F4 shows where you stand and the work you took on.
+F4 shows where you stand and the work you took on. On a controller, hold both shoulder buttons and pick Gangs (new in 0.1.10, not tried in the game yet; needs Rainy Day Clear View 0.1.5 for the menu).
 
 ## Good to know
 Works in saves you already have: gangs are chosen the first time you play them, and the paint goes into the save when you save. Every part has a switch in `BepInEx/config`. Don't remove the mod in the middle of a gang murder case. Turn on Debug.Log while testing: the log then names every gang, boss, member and meeting place.

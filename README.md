@@ -4,13 +4,15 @@ One download with 16 mods, the mod loader and everything else they need. Made fo
 
 ## Install
 
-1. Download **[RainyDayPack-1.0.0.zip](https://github.com/Superkob/shadows-of-doubt-rainy-day-mods/raw/main/RainyDayPack-1.0.0.zip)**. The download starts right away.
+1. Download **[RainyDayPack-1.1.0.zip](https://github.com/Superkob/shadows-of-doubt-rainy-day-mods/raw/main/RainyDayPack-1.1.0.zip)**. The download starts right away.
 2. In Steam, right-click Shadows of Doubt > **Manage** > **Browse local files**. A folder opens that contains `Shadows of Doubt.exe`. Close the game if it is running.
 3. Open the zip, select everything inside it and drag it into that folder. `winhttp.dll` and the `BepInEx` folder must sit **next to** `Shadows of Doubt.exe`, not in a folder of their own.
 4. Start the game from Steam. The **first start takes several minutes** and needs an internet connection, because the mod loader prepares itself. The window may stay black or look frozen. Let it finish. Later starts are faster.
 5. On the title screen, start a **new city** to get everything.
 
-If you already have mods for this game, move your old `BepInEx` folder somewhere else first.
+**Updating from an older pack:** close the game, unzip the new one into the same folder and choose **Replace the files in the destination**. Your saves stay. So do your mod settings, except those of Places and Quarters, which go back to normal.
+
+If you already have other mods for this game, move your old `BepInEx` folder somewhere else first.
 
 **Back up your saves before you start.** They are in `%USERPROFILE%\AppData\LocalLow\ColePowered Games\Shadows of Doubt` (paste that into the File Explorer address bar).
 
@@ -31,6 +33,20 @@ In a city, press **F8**. If your account with bills appears, the mods are runnin
 | T | Take a tram, at a tram stop |
 | Right mouse / left mouse / R | With a gun in hand: aim, fire, reload |
 
+### On a controller (Xbox names)
+
+| Button | What it does |
+|---|---|
+| Hold LB + RB | Opens a menu with your police record, bills and gangs. When chased: give yourself up. In jail: serve, pay bail or stay silent |
+| Click the right stick | Reload your gun, or take a tram at a tram stop |
+| Y / X | With a gun in hand: aim, fire |
+
+F11 is only on the keyboard.
+
+## What is new in 1.1.0
+
+Controller support for the police record, bills, gangs, reloading and the tram and police windows. **It has not been tried in the game yet.** If the game doesn't start or something breaks, go back to [version 1.0.0](https://github.com/Superkob/shadows-of-doubt-rainy-day-mods/raw/main/RainyDayPack-1.0.0.zip) the same way you update, and keep the log file.
+
 ## What is in it
 
 | Mod | Version | What it adds |
@@ -38,16 +54,16 @@ In a city, press **F8**. If your account with bills appears, the mods are runnin
 | [Cases](docs/Cases.md) | 0.3.2 | 18 kinds of murder case, two side jobs, 78 street conversations |
 | [Night Shift](docs/NightShift.md) | 0.1.3 | A police scanner and two side jobs |
 | [Places](docs/Places.md) | 0.1.3 | University, library, sports hall and harbour, with four murder cases |
-| [Quarters](docs/Quarters.md) | 0.1.4 | Precincts and wards per quarter, and hover trams |
-| [Gangs](docs/Gangs.md) | 0.1.9 | Gangs with turf, bosses, wars and work for you |
+| [Quarters](docs/Quarters.md) | 0.1.5 | Precincts and wards per quarter, and hover trams |
+| [Gangs](docs/Gangs.md) | 0.1.10 | Gangs with turf, bosses, wars and work for you |
 | [City Net](docs/CityNet.md) | 0.1.4 | A search engine, personal pages and a crime forum on every computer |
-| [Hard Time](docs/HardTime.md) | 0.1.7 | Police record, warrants, jail, alibis and confessions |
-| [Guns](docs/Guns.md) | 0.1.8 | Guns you can aim, fire and reload, with rubber bullets |
+| [Hard Time](docs/HardTime.md) | 0.1.8 | Police record, warrants, jail, alibis and confessions |
+| [Guns](docs/Guns.md) | 0.1.9 | Guns you can aim, fire and reload, with rubber bullets |
 | [Power Rooms](docs/PowerRooms.md) | 0.1.2 | A switchboard in every power room, keycard doors in luxury buildings |
-| [Expenses](docs/Expenses.md) | 0.1.4 | Rent, bills, fees and tips for sale |
+| [Expenses](docs/Expenses.md) | 0.1.5 | Rent, bills, fees and tips for sale |
 | [Long Memory](docs/LongMemory.md) | 0.2.1 | People remember how you treated them |
 | [City Plans](docs/CityPlans.md) | 0.7.2 | New townspeople in every city |
-| [Clear View](docs/ClearView.md) | 0.1.4 | Larger text, a better map, steadier controller handling |
+| [Clear View](docs/ClearView.md) | 0.1.5 | Larger text, a better map, steadier controller handling |
 | [Case Fixes](docs/CaseFixes.md) | 0.1.7 | Repairs bugs that made cases and jobs impossible to finish |
 | Smooth City | 0.5.4 | Fewer stutters, and objects appear from further away |
 | Libraries | 1.0.1 | Shared parts the others need |
@@ -55,7 +71,7 @@ In a city, press **F8**. If your account with bills appears, the mods are runnin
 ## Good to know
 
 - **Cities made with Places don't load without it.** Keep the pack installed for as long as you play such a city.
-- These are test builds. All of them have run together in the game, but nobody has played a new side job or murder case from start to finish yet.
+- These are test builds. The mods in 1.0.0 have all run together in the game. The six mods updated in 1.1.0 (Clear View, Expenses, Gangs, Guns, Hard Time, Quarters) have not been started in the game yet. Nobody has played a new side job or murder case from start to finish yet.
 - A game update can break the mods until they are rebuilt. If the game stops starting after an update, use "Turn off" below.
 - To change settings, close the game and edit the files in `BepInEx\config`. They appear after the first start.
 - When something goes wrong, keep `BepInEx\LogOutput.log` before you start the game again. It is overwritten at every start.

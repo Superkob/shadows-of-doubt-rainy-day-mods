@@ -1,6 +1,12 @@
-# RainyDayHardTime 0.1.7
+# RainyDayHardTime 0.1.8
 
 A police record, warrants and jail for you. Alibis, confessions and harder arrests for suspects.
+
+New in 0.1.8, not tried in the game yet:
+
+- Controller: hold both shoulder buttons for the police record, giving yourself up, and the desk in your cell (needs Rainy Day Clear View 0.1.5 for the menu). Police windows start on the harmless button.
+
+New in 0.1.7:
 
 - Firing a gun is a crime when somebody notices, even if you hit nobody (setting Police.Gunfire, needs Rainy Day Guns). Shots that hit somebody who is attacking you don't count.
 
@@ -11,6 +17,7 @@ A police record, warrants and jail for you. Alibis, confessions and harder arres
 - F6 in the cell: serve the time, pay bail, or say nothing and try to break out.
 - F6 while an enforcer is chasing you: give yourself up, for a third off the sentence.
 - F6 otherwise: read your record. Fines can be paid inside City Hall.
+- On a controller, the first entry of the shoulder button menu does what F6 does.
 - Killers keep going while you serve your time.
 
 ## Suspects

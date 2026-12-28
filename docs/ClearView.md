@@ -1,4 +1,4 @@
-# RainyDayClearView 0.1.4
+# RainyDayClearView 0.1.5
 
 Larger text, a more useful map and steadier controller handling.
 
@@ -18,6 +18,7 @@ Larger text, a more useful map and steadier controller handling.
 ## Controller
 - PredictableCards: the d-pad on the case board picks the card in that direction and scrolls to it.
 - PagesBeforeInventory: d-pad up turns the page of what you are looking at instead of opening the inventory.
+- ModMenu: hold both shoulder buttons (the lean buttons) to open a menu with your police record, bills and gangs. It shows what the Rainy Day mods you have offer, and replaces F4, F6 and F8.
 - KeepStickScrolling: keeps the right stick scrolling the case board and map.
 
 Each one has a switch in `BepInEx/config/RainyDay.ClearView.cfg`. If you install Map Improvements or Controller Fix, turn off IconSize (1), KeepView and PredictableCards here first.
