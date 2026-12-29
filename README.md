@@ -4,7 +4,7 @@ One download with 16 mods, the mod loader and everything else they need. Made fo
 
 ## Install
 
-1. Download **[RainyDayPack-1.1.0.zip](https://github.com/Superkob/shadows-of-doubt-rainy-day-mods/raw/main/RainyDayPack-1.1.0.zip)**. The download starts right away.
+1. Download **[RainyDayPack-1.2.0.zip](https://github.com/Superkob/shadows-of-doubt-rainy-day-mods/raw/main/RainyDayPack-1.2.0.zip)**. The download starts right away.
 2. In Steam, right-click Shadows of Doubt > **Manage** > **Browse local files**. A folder opens that contains `Shadows of Doubt.exe`. Close the game if it is running.
 3. Open the zip, select everything inside it and drag it into that folder. `winhttp.dll` and the `BepInEx` folder must sit **next to** `Shadows of Doubt.exe`, not in a folder of their own.
 4. Start the game from Steam. The **first start takes several minutes** and needs an internet connection, because the mod loader prepares itself. The window may stay black or look frozen. Let it finish. Later starts are faster.
@@ -43,9 +43,19 @@ In a city, press **F8**. If your account with bills appears, the mods are runnin
 
 F11 is only on the keyboard.
 
-## What is new in 1.1.0
+## What is new in 1.2.0
 
-Controller support for the police record, bills, gangs, reloading and the tram and police windows. **It has not been tried in the game yet.** If the game doesn't start or something breaks, go back to [version 1.0.0](https://github.com/Superkob/shadows-of-doubt-rainy-day-mods/raw/main/RainyDayPack-1.0.0.zip) the same way you update, and keep the log file.
+Smooth City 0.5.7:
+
+- Fixes a freeze of about 0.2 seconds that came back every 1.5 seconds while cameras or other security were switched off.
+- Removes rooms you have not been near for a minute, so that preparing rooms ahead no longer stops in long sessions.
+- Writes memory use and more detail about long freezes to the log file. Nothing is sent anywhere.
+
+If the game still stutters, keep `BepInEx\LogOutput.log` from that session before you start the game again.
+
+If something breaks, go back to [version 1.1.0](https://github.com/Superkob/shadows-of-doubt-rainy-day-mods/raw/main/RainyDayPack-1.1.0.zip) the same way you update.
+
+Since 1.1.0: controller support for the police record, bills, gangs, reloading and the tram and police windows. The buttons have not been tried in the game yet.
 
 ## What is in it
 
@@ -65,13 +75,13 @@ Controller support for the police record, bills, gangs, reloading and the tram a
 | [City Plans](docs/CityPlans.md) | 0.7.2 | New townspeople in every city |
 | [Clear View](docs/ClearView.md) | 0.1.5 | Larger text, a better map, steadier controller handling |
 | [Case Fixes](docs/CaseFixes.md) | 0.1.7 | Repairs bugs that made cases and jobs impossible to finish |
-| Smooth City | 0.5.4 | Fewer stutters, and objects appear from further away |
+| Smooth City | 0.5.7 | Fewer stutters, and objects appear from further away |
 | Libraries | 1.0.1 | Shared parts the others need |
 
 ## Good to know
 
 - **Cities made with Places don't load without it.** Keep the pack installed for as long as you play such a city.
-- These are test builds. The mods in 1.0.0 have all run together in the game. The six mods updated in 1.1.0 (Clear View, Expenses, Gangs, Guns, Hard Time, Quarters) have not been started in the game yet. Nobody has played a new side job or murder case from start to finish yet.
+- These are test builds. All of them have run together in the game, this version for about 20 minutes. Nobody has played a new side job or murder case from start to finish yet.
 - A game update can break the mods until they are rebuilt. If the game stops starting after an update, use "Turn off" below.
 - To change settings, close the game and edit the files in `BepInEx\config`. They appear after the first start.
 - When something goes wrong, keep `BepInEx\LogOutput.log` before you start the game again. It is overwritten at every start.
